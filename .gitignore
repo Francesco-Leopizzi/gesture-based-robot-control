@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ROS / Catkin generated files
+build/
+devel/
+install/
+log/
+logs/
+.catkin_tools/
+*.bag
+*.bag.active
+
+# Gazebo
+.gazebo/
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary documents and archives
+~$*
+*.tmp
+*.bak
+*.zip
+*.rar
+*.7z
+*.tar.gz
